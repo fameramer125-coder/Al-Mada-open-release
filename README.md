@@ -5,7 +5,7 @@ Per-word measures of how far a colloquial word's use departs from its Standard A
 Files: mada_2991.csv, mada_2991.json, DATA_DICTIONARY.md, SHA256.txt.
 
 Citation: Amer, A. F. (2026). Al-Mada 2991: residual distance of colloquial Arabic words from Standard Arabic.
-Author and owner: Adel F. Amer.
+Author: Adel F. Amer.
 
 
 Earlier releases (mada_1000.*, mada_1991.* with their dictionaries) are kept as subsets; scores are percentiles within each table.
